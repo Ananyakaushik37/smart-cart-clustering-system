@@ -64,3 +64,16 @@ This project demonstrates how Machine Learning classification techniques can be 
 **Project Category:** Artificial Intelligence and Machine Learning
 
 **Project Type:** Academic / Minor Project
+## Project Visualizations
+
+### 1. Loan Approval Distribution
+![Loan Approval Distribution](outputs/loan_approval_distribution.png)
+
+### 2. Applicant Financial Analysis
+![Applicant Financial Boxplots](outputs/applicant_financial_boxplots.png)
+
+### 3. Credit Score vs Loan Approval
+![Credit Score vs Loan Approval](outputs/credit_score_vs_loan_approval.png)
+
+### 4. Correlation Heatmap
+![Correlation Heatmap](outputs/correlation_heatmap.png)
