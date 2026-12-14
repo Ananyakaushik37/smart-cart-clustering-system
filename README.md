@@ -1,4 +1,4 @@
-![Credit Wise Loan System](outputs/project-cover.png)
+![Credit Wise Loan System](outputs/Credit%20Wise%20Loan%20System%20Banner.png)
 # smart-cart-clustering-system
 A Machine Learning project focused on customer segmentation using clustering techniques.
 # Credit Wise Loan System
